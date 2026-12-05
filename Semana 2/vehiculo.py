@@ -1,7 +1,7 @@
 # TAREA SEMANA 2: Mi primer modelo orientado a objetos en Python
 
 class Vehiculo:
-    """Representa un automóvil del mundo real con atributos y comportamientos básicos."""
+    "Representa un automóvil del mundo real con atributos y comportamientos básicos."
 
     def __init__(self, marca: str, modelo: str, combustible: int):
         self.marca = marca
